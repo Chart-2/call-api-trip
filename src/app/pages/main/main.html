@@ -1,0 +1,36 @@
+<div class="top-bar">
+  <button mat-raised-button color="primary" (click)="callApi()">refresh</button>
+
+  <mat-form-field appearance="outline">
+    <input matInput #keyword placeholder="Keyword"/>
+  </mat-form-field>
+  <button mat-raised-button color="primary" (click)="findOne(keyword)">FindOne</button>
+
+  <mat-form-field appearance="outline">
+    <input matInput #name placeholder="Name"/>
+  </mat-form-field>
+  <button mat-raised-button color="primary" (click)="findName(name)">FindName</button>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Country</mat-label>
+    <mat-select [(value)]="selectedCountry">
+    <mat-option *ngFor="let c of countries" [value]="c">{{c}}</mat-option>
+    </mat-select>
+
+  </mat-form-field>
+<button mat-raised-button color="primary" (click)="findByCountry(selectedCountry)">
+  FindCountry</button>
+</div>
+
+<div class="result-box">
+  <div class="trip-card" *ngFor="let trip of trips" [routerLink]="['/detail', trip.idx]">
+    <img [src]="trip.coverimage" alt="{{ trip.name }}" />
+    <h2>{{ trip.name }}</h2>
+  </div>
+</div>
+
+<div class="add-button-wrapper">
+  <button mat-raised-button color="accent" class="add-button" [routerLink]="['/insert']">
+    + เพิ่มข้อมูล
+  </button>
+</div>

@@ -1,0 +1,71 @@
+
+.detail-card {
+  width: 60%;
+  margin: 100px auto 0;
+  background: rgba(255,255,255,0.7);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.detail-card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn.primary {
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background-color: #3b7bd1;
+}
+
+.btn.secondary {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn.secondary:hover {
+  background-color: #ddd;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.back-btn {
+  border: 1px solid #ffc107;      /* เส้นขอบเหลือง */
+  color: #856404;                  /* ตัวอักษรเหลืองเข้ม */
+  background-color: #fff8e1;       /* พื้นหลังเหลืองอ่อน */
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+
+  margin-top: 20px;
+  margin-left: 20px;               /* ขยับจากขอบซ้าย */
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.back-btn:hover {
+  background-color: #ffecb5;       /* hover เหลืองเข้มขึ้น */
+  color: #6c4c00;
+  border-color: #ffca2c;
+}
+
+.back-btn:active {
+  transform: scale(0.97);
+}

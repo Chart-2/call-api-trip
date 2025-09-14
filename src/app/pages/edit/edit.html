@@ -1,0 +1,64 @@
+<button type="button" 
+        class="btn btn-outline-primary position-absolute top-0 start-0 m-3 back-btn"
+        (click)="goBack()">
+  <i class="bi bi-arrow-left"></i> ย้อนกลับ
+</button>
+
+<div class="insert-page">
+  <div class="card">
+    <h2 class="title">แก้ไขข้อมูล</h2>
+
+    <div class="from">
+      <div class="row">
+       <label>
+         ชื่อ
+        <input [(ngModel)]="name" placeholder="ชื่อสถานที่ท่องเที่ยว" />
+        </label>
+
+        <label>
+        ราคา
+        <input [(ngModel)]="price" type="number" placeholder="เช่น 2500" />
+        </label>
+            <label>
+                    zone ประเทศ
+                    <select [(ngModel)]="destinationId" (ngModelChange)="onZoneChange()">
+                        <option [ngValue]="null" disabled>เลือกโซน</option>
+                        <option *ngFor="let z of zones" [ngValue]="z.value">{{ z.name }}</option>
+                    </select>
+                </label>
+
+                <label>
+                    ประเทศ
+                    <select [(ngModel)]="country" [disabled]="destinationId == null">
+                        <option [ngValue]="null" disabled>เลือกประเทศ</option>
+                        <option *ngFor="let c of filteredCountries" [ngValue]="c">{{ c }}</option>
+                    </select>
+                </label>
+
+          <label>
+        จำนวนวัน
+        <input [(ngModel)]="duration" type="number" placeholder="เช่น 5" />
+        </label>
+
+        <label class="full">
+        รายละเอียด
+        <textarea [(ngModel)]="detail" rows="4" placeholder="รายละเอียดเพิ่มเติม..."></textarea>
+        </label>
+
+        <label class="full">
+        URL รูปภาพ
+        <input [(ngModel)]="cover" placeholder="https://..." />
+        </label>
+      </div>
+
+      <div class="actions">
+        <button type="button" (click)="addfrom()" class="btn primary">💾 บันทึก</button>
+        <button type="button" (click)="resetForm()" class="btn secondary">↺ รีเซ็ต</button>
+      </div>
+    </div>
+
+    <div class="message success" *ngIf="saved">
+      ✅ บันทึกเรียบร้อยแล้ว
+    </div>
+  </div>
+</div>

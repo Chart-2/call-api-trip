@@ -1,0 +1,123 @@
+.insert-page {
+  display: flex;
+  justify-content: center;   /* จัดกึ่งกลางแนวนอน */
+  align-items: center;       /* จัดกึ่งกลางแนวตั้ง */
+  min-height: 100vh;         /* ให้สูงเต็มหน้าจอ */
+  font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  background: rgba(255,255,255,0.7);
+  padding: 2rem 2.5rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #333;
+}
+
+.from .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem 2rem;
+}
+
+.from .row label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.from .row label.full {
+  grid-column: 1 / -1;
+}
+
+.from input,
+.from select,
+.from textarea {
+  margin-top: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.from input:focus,
+.from select:focus,
+.from textarea:focus {
+  border-color: #4a90e2;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn.primary {
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background-color: #3b7bd1;
+}
+
+.btn.secondary {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn.secondary:hover {
+  background-color: #ddd;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.message.success {
+  margin-top: 1.2rem;
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #c8e6c9;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.back-btn {
+  border-color: #ffc107;        /* สีเหลือง */
+  color: #856404;               /* ตัวอักษรเหลืองเข้มอ่านง่าย */
+  background-color: #fff8e1;    /* พื้นหลังเหลืองอ่อน */
+
+  margin-top: 20px;
+  margin-left: 20px;        /* ขยับจากขอบซ้าย */
+}
+
+
+.back-btn:hover {
+  background-color: #ffecb5;    /* hover เหลืองเข้มขึ้น */
+  color: #6c4c00;
+  border-color: #ffca2c;
+}

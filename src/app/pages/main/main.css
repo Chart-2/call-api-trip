@@ -1,0 +1,77 @@
+.top-bar {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+  
+}
+
+
+/* กล่องแสดงผลข้อมูล */
+.result-box {
+
+  width: 80%;
+  height: 400px;           /* กำหนดความสูงของกรอบ */
+   margin: 40px auto 0;            /* จัดกึ่งกลาง */
+  background: rgba(255,255,255,0.7);
+  border-radius: 16px;
+  padding: 20px;
+  overflow-y: auto;         /* ✅ ให้เลื่อนข้อมูลได้ */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* สไตล์แต่ละชื่อทริป */
+.result-box h2 {
+  margin: 10px 0;
+  padding: 10px;
+ 
+  border-radius: 8px;
+}
+
+.trip-card {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* ระยะห่างระหว่างรูปกับชื่อ */
+
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.trip-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;  /* ครอบรูปไม่ให้เบี้ยว */
+  border-radius: 6px;
+}
+
+.trip-card h2 {
+  margin: 0;
+  font-size: 18px;
+}
+.add-button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.add-button {
+  background: linear-gradient(135deg, #42e695, #3bb2b8);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.3s;
+}
+
+.add-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+  background: linear-gradient(135deg, #6fffd0, #4ecdc4);
+}

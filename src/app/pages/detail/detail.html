@@ -1,0 +1,20 @@
+<button type="button" 
+        class="btn btn-outline-primary position-absolute top-0 start-0 m-3 back-btn"
+        (click)="goBack()">
+  <i class="bi bi-arrow-left"></i> ย้อนกลับ
+</button>
+
+<div class="detail-card" *ngIf="trip">
+  <img [src]="trip?.coverimage" alt="{{ trip?.name }}" />
+  <h2>{{ trip?.name }}</h2>
+  <p><strong>รายละเอียด:</strong> {{ trip?.detail }}</p>
+  <p><strong>ราคา:</strong> {{ trip?.price }} บาท</p>
+  <p><strong>ประเทศ:</strong> {{ trip?.country }}</p>
+  <p><strong>ทวีป:</strong> {{ trip?.destination_zone }}</p>
+
+  <div class="action-buttons">
+    <button class="btn btn-warning" [routerLink]="['/edit',trip.idx]">✏️ แก้ไข</button>
+    <button class="btn btn-danger" (click)="dalete()">🗑️ ลบ</button>
+  </div>
+
+</div>
